@@ -45,30 +45,97 @@ gtag('config', 'G-P91W5TYF16');
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ApartmentComplex",
-  "@id": "https://sandrosantosimoveis.com.br/empreendimentos/constantino-campo-belo.html#empreendimento",
-  "name": "Constantino Campo Belo",
-  "description": "Empreendimento residencial da Tibério pronto para morar, localizado na Rua Constantino de Sousa, 258, no Campo Belo, São Paulo. Possui studios e apartamentos de 2 e 3 dormitórios.",
-  "url": "https://sandrosantosimoveis.com.br/empreendimentos/constantino-campo-belo.html",
-  "image": [
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-estacao-eucaliptos.jpg",
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-decorado.webp",
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-piscina.jpg",
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-gourmet.jpg",
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-festas.jpg",
-    "https://sandrosantosimoveis.com.br/empreendimentos/constantino-academia.jpg"
-  ],
-  "brand": {
-    "@type": "Brand",
-    "name": "Tibério"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Rua Constantino de Sousa, 258",
-    "addressLocality": "São Paulo",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
-  }
+  "@graph": [
+    {
+      "@type": "ApartmentComplex",
+      "@id": "https://sandrosantosimoveis.com.br/empreendimentos/constantino-campo-belo.html#empreendimento",
+      "name": "Constantino Campo Belo",
+      "description": "Empreendimento residencial da Tibério pronto para morar, localizado na Rua Constantino de Sousa, 258, no Campo Belo, São Paulo. Possui studios e apartamentos de 2 e 3 dormitórios.",
+      "url": "https://sandrosantosimoveis.com.br/empreendimentos/constantino-campo-belo.html",
+      "image": [
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-estacao-eucaliptos.jpg",
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-decorado.webp",
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-piscina.jpg",
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-gourmet.jpg",
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-festas.jpg",
+        "https://sandrosantosimoveis.com.br/empreendimentos/constantino-academia.jpg"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Tibério"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Constantino de Sousa, 258",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "04605-001",
+        "addressCountry": "BR"
+      },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Piscina adulto e infantil", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Academia / Fitness", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Espaço Pet / Dog Agility", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Espaço Gourmet", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Churrasqueira", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Salão de Festas", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Coworking", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Lavanderia", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Playground", "value": true }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://sandrosantosimoveis.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Empreendimentos",
+          "item": "https://sandrosantosimoveis.com.br/empreendimentos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Constantino Campo Belo"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é o Constantino Campo Belo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É um empreendimento residencial da Tibério, pronto para morar, localizado na Rua Constantino de Sousa, 258, no Campo Belo, Zona Sul de São Paulo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais apartamentos existem no Constantino Campo Belo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O empreendimento reúne opções de studios a partir de 24 m² e apartamentos de 2 dormitórios (55,92 m² e 57,14 m²) e 3 dormitórios (69,80 m² com suíte)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Constantino Campo Belo fica perto do Metrô?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O empreendimento fica a aproximadamente 700 metros da Estação Eucaliptos, da Linha 5-Lilás, e a 700 metros do Shopping Ibirapuera."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 
