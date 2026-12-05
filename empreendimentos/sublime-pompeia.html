@@ -7,13 +7,11 @@
 <title>Sublime Pompéia Tibério: Plantas de Studios, 2 e 3 Dorms (24 a 77 m²)</title>
 
 <meta name="description" content="Sublime Pompéia da Tibério na Zona Oeste de SP: studios e apartamentos de 2 e 3 dormitórios (24 a 77 m²) com suíte, churrasqueira e até 2 vagas. A 5 min do Metrô Vila Madalena.">
-
 <meta name="robots" content="index, follow">
-    
 <link rel="canonical" href="https://sandrosantosimoveis.com.br/empreendimentos/sublime-pompeia.html">
 
 <!-- GOOGLE ANALYTICS 4 -->
-<script async src="https://googletagmanager.com"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P91W5TYF16"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -21,15 +19,63 @@ gtag('js', new Date());
 gtag('config', 'G-P91W5TYF16');
 </script>
 
-<!-- DADOS ESTRUTURADOS -->
+<!-- DADOS ESTRUTURADOS (SEO + FAQ) -->
 <script type="application/ld+json">
-... (cole aqui o JSON-LD completo do Sublime Pompéia) ...
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "RealEstateListing",
+      "name": "Sublime Pompéia - Tibério",
+      "description": "Empreendimento residencial da Tibério na Pompéia, Zona Oeste de São Paulo, com studios (24 a 31 m²), 2 dormitórios com suíte (47 m²) e 3 dormitórios com suítes (75 a 77 m²).",
+      "url": "https://sandrosantosimoveis.com.br/empreendimentos/sublime-pompeia.html",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressNeighborhood": "Pompéia",
+        "addressCountry": "BR"
+      },
+      "broker": {
+        "@type": "RealEstateAgent",
+        "name": "Sandro Imóveis Inteligentes",
+        "telephone": "+55-11-94784-2342"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais são as metragens e tipologias do Sublime Pompéia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Sublime Pompéia da Tibério oferece studios (24 a 31 m²), apartamentos de 2 dormitórios com suíte (47 m²) e apartamentos de 3 dormitórios com suítes (75 a 77 m²), com opções de varanda gourmet e até 2 vagas determinadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica localizado o Sublime Pompéia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O empreendimento fica no bairro da Pompéia, Zona Oeste de São Paulo, a cerca de 5 minutos da Estação Vila Madalena do Metrô e próximo à futura estação Sesc Pompéia, Shopping Bourbon e Allianz Parque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são as áreas de lazer do Sublime Pompéia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O condomínio conta com piscina, academia (fitness), churrasqueira na cobertura, coworking, pet spa, quadra esportiva (play sports) e playground."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 
 <style>
-
-<style>
-
 *{
     margin:0;
     padding:0;
@@ -63,7 +109,6 @@ a{
 }
 
 /* TOPO */
-
 header{
     background:#111;
     color:#fff;
@@ -92,18 +137,22 @@ header{
     padding:10px 18px;
     border-radius:6px;
     font-weight:bold;
+    transition:background .2s;
+}
+
+.header-button:hover,
+.cta:hover,
+.form button:hover{
+    background:#cf5a15;
 }
 
 /* HERO */
-
 .hero{
     min-height:600px;
-
     background:
     linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),
     url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=80")
     center/cover no-repeat;
-
     display:flex;
     align-items:center;
     color:#fff;
@@ -141,10 +190,10 @@ header{
     border-radius:6px;
     font-size:18px;
     font-weight:bold;
+    transition:background .2s;
 }
 
 /* DESTAQUES */
-
 .highlights{
     background:#f6f6f6;
     padding:65px 0;
@@ -192,8 +241,28 @@ header{
     color:#666;
 }
 
-/* PLANTA */
+.subpages-links{
+    text-align:center;
+    margin-top:35px;
+}
 
+.subpages-links p{
+    margin-bottom:14px;
+}
+
+.subpages-links a{
+    display:inline-block;
+    margin:6px 10px;
+    color:#c45b1b;
+    font-weight:bold;
+    border-bottom:1px solid transparent;
+}
+
+.subpages-links a:hover{
+    border-bottom-color:#c45b1b;
+}
+
+/* PLANTA */
 .plant{
     padding:70px 0;
 }
@@ -231,7 +300,6 @@ header{
 }
 
 /* LAZER */
-
 .leisure{
     background:#f6f6f6;
     padding:70px 0;
@@ -263,7 +331,6 @@ header{
 }
 
 /* LOCALIZAÇÃO */
-
 .location{
     padding:70px 0;
     text-align:center;
@@ -280,8 +347,35 @@ header{
     color:#555;
 }
 
-/* FORMULÁRIO */
+/* FICHA TÉCNICA E FAQ */
+.tech-card{
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 5px 20px rgba(0,0,0,.07);
+    text-align:left;
+    margin-bottom:30px;
+}
 
+.tech-card:last-child{
+    margin-bottom:0;
+}
+
+.tech-card p{
+    color:#444;
+    margin-bottom:12px;
+}
+
+.tech-card p:last-child{
+    margin-bottom:0;
+}
+
+.tech-card h3{
+    font-size:22px;
+    margin-bottom:18px;
+}
+
+/* FORMULÁRIO */
 .contact{
     background:#111;
     color:#fff;
@@ -326,10 +420,10 @@ header{
     border-radius:6px;
     font-size:18px;
     font-weight:bold;
+    transition:background .2s;
 }
 
 /* RODAPÉ */
-
 footer{
     background:#080808;
     color:#aaa;
@@ -339,7 +433,6 @@ footer{
 }
 
 /* WHATSAPP */
-
 .whatsapp{
     position:fixed;
     right:18px;
@@ -352,16 +445,17 @@ footer{
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:25px;
-    font-weight:bold;
     z-index:2000;
     box-shadow:0 4px 15px rgba(0,0,0,.25);
+    transition:transform .2s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.06);
 }
 
 /* MOBILE */
-
 @media(max-width:768px){
-
     .hero{
         min-height:570px;
     }
@@ -410,331 +504,171 @@ footer{
     .contact h2{
         font-size:29px;
     }
-
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
-
-<div class="container header-content">
-
-<div class="logo">
-SANDRO IMÓVEIS INTELIGENTES
-</div>
-
-<a href="#contato" class="header-button">
-Quero conhecer
-</a>
-
-</div>
-
+  <div class="container header-content">
+    <div class="logo">SANDRO IMÓVEIS INTELIGENTES</div>
+    <a href="#contato" class="header-button">Quero conhecer</a>
+  </div>
 </header>
 
-
 <section class="hero">
-
-<div class="container hero-content">
-
-<div class="tag">
-SUBLIME POMPÉIA
-</div>
-
-<h1>
-Sublime Pompéia Tibério
-<br>
-Apartamentos na Pompéia em São Paulo
-</h1>
-
-
-<p> Conheça o Sublime Pompéia, empreendimento da Tibério em São Paulo, com diferentes opções de plantas, lazer e conforto para sua família. </p>
-
-
-<a href="#contato" class="cta">
-Quero conhecer o Sublime
-</a>
-
-</div>
-
+  <div class="container hero-content">
+    <div class="tag">SUBLIME POMPÉIA</div>
+    <h1>
+      Sublime Pompéia Tibério
+      <br>
+      Apartamentos na Pompéia em São Paulo
+    </h1>
+    <p>Conheça o Sublime Pompéia, empreendimento da Tibério em São Paulo, com diferentes opções de plantas, lazer e conforto para sua família.</p>
+    <a href="#contato" class="cta">Quero conhecer o Sublime</a>
+  </div>
 </section>
-
 
 <section class="highlights">
+  <div class="container">
+    <div class="section-title">
+      <h2>Sublime Pompéia: apartamentos e plantas</h2>
+      <p>Conheça as opções de moradia, plantas e áreas de lazer do empreendimento da Tibério na região da Pompéia, em São Paulo.</p>
+    </div>
 
-<div class="container">
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h3>3 dormitórios</h3>
+        <p>Mais espaço para sua família e para os momentos do dia a dia.</p>
+      </div>
 
-<div class="section-title">
+      <div class="card">
+        <div class="card-icon">🚗</div>
+        <h3>2 vagas determinadas</h3>
+        <p>Mais comodidade para você e sua família.</p>
+      </div>
 
-<h2>
-Sublime Pompéia: apartamentos e plantas
-</h2>
+      <div class="card">
+        <div class="card-icon">🔥</div>
+        <h3>Churrasqueira na varanda</h3>
+        <p>Um espaço especial para receber amigos e aproveitar bons momentos.</p>
+      </div>
+    </div>
 
-<p>
-Conheça as opções de moradia, plantas e áreas de lazer do empreendimento da Tibério na região da Pompéia, em São Paulo.
-</p>
-    
-</div>
-
-
-<div class="cards">
-
-<div class="card">
-
-<div class="card-icon">🏠</div>
-
-<h3>
-3 dormitórios
-</h3>
-
-<p>
-Mais espaço para sua família e para os momentos do dia a dia.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="card-icon">🚗</div>
-
-<h3>
-2 vagas determinadas
-</h3>
-
-<p>
-Mais comodidade para você e sua família.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<div class="card-icon">🔥</div>
-
-<h3>
-Churrasqueira na varanda
-</h3>
-
-<p>
-Um espaço especial para receber amigos e aproveitar bons momentos.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-<div style="text-align:center;margin-top:35px;">
-
-<p style="margin-bottom:18px;">
-Veja também as outras opções do Sublime Pompéia:
-</p>
-
-<a href="sublime-pompeia-2-dorms.html" style="display:inline-block;margin:8px;color:#c45b1b;font-weight:bold;">
-Apartamentos de 2 dormitórios
-</a>
-
-<a href="sublime-pompeia-3dorms.html" style="display:inline-block;margin:8px;color:#c45b1b;font-weight:bold;">
-Apartamentos de 3 dormitórios
-</a>
-
-<a href="sublime-pompeia-studios.html" style="display:inline-block;margin:8px;color:#c45b1b;font-weight:bold;">
-Studios
-</a>
-
-</div>
-
-</div>
-
+    <div class="subpages-links">
+      <p>Veja também as outras opções do Sublime Pompéia:</p>
+      <a href="sublime-pompeia-2-dorms.html">Apartamentos de 2 dormitórios</a>
+      <a href="sublime-pompeia-3dorms.html">Apartamentos de 3 dormitórios</a>
+      <a href="sublime-pompeia-studios.html">Studios</a>
+    </div>
+  </div>
 </section>
-
 
 <section class="plant">
+  <div class="container plant-content">
+    <div class="plant-image">
+      <img
+        src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/main/empreendimentos/3-dormitorios.png"
+        alt="Planta do apartamento de 3 dormitórios do Sublime Pompéia"
+        loading="lazy"
+      >
+    </div>
 
-<div class="container plant-content">
-
-<div class="plant-image">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/main/empreendimentos/3-dormitorios.png"
-alt="Planta do apartamento de 3 dormitórios do Sublime Pompéia"
->
-
-</div>
-
-
-<div class="plant-text">
-
-<h2>
-Conheça as plantas do Sublime Pompéia
-</h2>
-
-<p>
-O Sublime Pompéia conta com diferentes opções de apartamentos. Veja nesta imagem um exemplo da planta de 3 dormitórios e consulte também as opções de 2 dormitórios e studios.
-</p>
-    
-<ul class="plant-list">
-
-<li>✓ 3 dormitórios</li>
-
-<li>✓ Suíte</li>
-
-<li>✓ 2 vagas determinadas</li>
-
-<li>✓ Churrasqueira na varanda</li>
-
-</ul>
-
-</div>
-
-</div>
-
+    <div class="plant-text">
+      <h2>Conheça as plantas do Sublime Pompéia</h2>
+      <p>O Sublime Pompéia conta com diferentes opções de apartamentos. Veja nesta imagem um exemplo da planta de 3 dormitórios e consulte também as opções de 2 dormitórios e studios.</p>
+      <ul class="plant-list">
+        <li>✓ 3 dormitórios</li>
+        <li>✓ Suíte</li>
+        <li>✓ 2 vagas determinadas</li>
+        <li>✓ Churrasqueira na varanda</li>
+      </ul>
+    </div>
+  </div>
 </section>
-
 
 <section class="leisure">
+  <div class="container">
+    <div class="section-title">
+      <h2>Estrutura para viver melhor</h2>
+      <p>Espaços pensados para diferentes momentos da sua rotina.</p>
+    </div>
 
-<div class="container">
+    <div class="gallery">
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/main/empreendimentos/pet-spa.jpg"
+          alt="Pet Spa do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Pet Spa</div>
+      </div>
 
-<div class="section-title">
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/fitness.jpg"
+          alt="Fitness do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Fitness</div>
+      </div>
 
-<h2>
-Estrutura para viver melhor
-</h2>
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-churrasqueira-cobertura.jpg"
+          alt="Churrasqueira do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Churrasqueira</div>
+      </div>
 
-<p>
-Espaços pensados para diferentes momentos da sua rotina.
-</p>
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-coworking.jpg"
+          alt="Coworking do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Coworking</div>
+      </div>
 
-</div>
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-piscina.jpg"
+          alt="Piscina do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Piscina</div>
+      </div>
 
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-play-sports.jpg"
+          alt="Quadra esportiva do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Play Sports</div>
+      </div>
 
-<div class="gallery">
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/main/empreendimentos/pet-spa.jpg"
-alt="Pet Spa do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Pet Spa
-</div>
-
-</div>
-
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/fitness.jpg"
-alt="Fitness do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Fitness
-</div>
-</div>
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-churrasqueira-cobertura.jpg"
-alt="Churrasqueira do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Churrasqueira
-</div>
-
-</div>
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-coworking.jpg"
-alt="Coworking do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Coworking
-</div>
-
-</div>
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-piscina.jpg"
-alt="Piscina do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Piscina
-</div>
-
-</div>
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-play-sports.jpg"
-alt="Quadra esportiva do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Play Sports
-</div>
-
-</div>
-
-<div class="gallery-item">
-
-<img
-src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-playground.jpg"
-alt="Playground do Sublime Pompéia"
->
-
-<div class="gallery-caption">
-Playground
-</div>
-
-</div>
-
-</div>
-
-</div>
-
+      <div class="gallery-item">
+        <img
+          src="https://raw.githubusercontent.com/Sandro-2027/sandro-imoveis/refs/heads/main/empreendimentos/sublime-pompeia-playground.jpg"
+          alt="Playground do Sublime Pompéia"
+          loading="lazy"
+        >
+        <div class="gallery-caption">Playground</div>
+      </div>
+    </div>
+  </div>
 </section>
 
-
-<section class="location"></section>
-
-
 <section class="location">
-
-<div class="container">
-
-<h2>
-Sublime Pompéia
-</h2>
-
-<p>
-O Sublime Pompéia, da construtora Tibério, é um empreendimento residencial localizado na região da Pompéia, em São Paulo. Conheça as opções de apartamentos, plantas, studios e espaços de lazer. Consulte as características das unidades, disponibilidade e condições comerciais.
-</p>
-
-<a href="#contato" class="cta">
-Quero receber informações
-</a>
-
-</div>
-
+  <div class="container">
+    <h2>Sublime Pompéia</h2>
+    <p>O Sublime Pompéia, da construtora Tibério, é um empreendimento residencial localizado na região da Pompéia, em São Paulo. Conheça as opções de apartamentos, plantas, studios e espaços de lazer. Consulte as características das unidades, disponibilidade e condições comerciais.</p>
+    <a href="#contato" class="cta">Quero receber informações</a>
+  </div>
 </section>
 
 <section class="highlights" id="ficha-tecnica">
@@ -744,125 +678,74 @@ Quero receber informações
       <p>Informações detalhadas sobre tipologias, localização na Zona Oeste e áreas comuns.</p>
     </div>
 
-    <div class="card" style="text-align:left; margin-bottom: 30px;">
-      <p style="margin-bottom:10px;"><strong>Empreendimento:</strong> Sublime Pompéia</p>
-      <p style="margin-bottom:10px;"><strong>Construtora:</strong> Tibério Construtora</p>
-      <p style="margin-bottom:10px;"><strong>Bairro / Região:</strong> Pompéia – Zona Oeste, São Paulo – SP</p>
-      <p style="margin-bottom:10px;"><strong>Tipologias e Metragens:</strong> Studios (24 a 31 m²), 2 dormitórios com suíte (47 m²) e 3 dormitórios com suítes (75 a 77 m²)</p>
-      <p style="margin-bottom:10px;"><strong>Diferenciais das Unidades:</strong> Opções com varanda com churrasqueira e até 2 vagas determinadas</p>
-      <p style="margin-bottom:10px;"><strong>Mobilidade e Entorno:</strong> A 5 minutos da Estação Vila Madalena (Linha 2-Verde) e próximo à futura Estação Sesc Pompéia, Sesc Pompéia, Shopping Bourbon, Allianz Parque e Hospital São Camilo.</p>
-      <p style="margin-bottom:0;"><strong>Lazer Completo:</strong> Piscina, Fitness, Churrasqueira na Cobertura, Coworking, Pet Spa, Play Sports e Playground.</p>
+    <div class="tech-card">
+      <p><strong>Empreendimento:</strong> Sublime Pompéia</p>
+      <p><strong>Construtora:</strong> Tibério Construtora</p>
+      <p><strong>Bairro / Região:</strong> Pompéia – Zona Oeste, São Paulo – SP</p>
+      <p><strong>Tipologias e Metragens:</strong> Studios (24 a 31 m²), 2 dormitórios com suíte (47 m²) e 3 dormitórios com suítes (75 a 77 m²)</p>
+      <p><strong>Diferenciais das Unidades:</strong> Opções com varanda com churrasqueira e até 2 vagas determinadas</p>
+      <p><strong>Mobilidade e Entorno:</strong> A 5 minutos da Estação Vila Madalena (Linha 2-Verde) e próximo à futura Estação Sesc Pompéia, Sesc Pompéia, Shopping Bourbon, Allianz Parque e Hospital São Camilo.</p>
+      <p><strong>Lazer Completo:</strong> Piscina, Fitness, Churrasqueira na Cobertura, Coworking, Pet Spa, Play Sports e Playground.</p>
     </div>
 
-    <div class="card" style="text-align:left;">
-      <h3 style="margin-bottom:15px;">Perguntas frequentes sobre o Sublime Pompéia</h3>
-      
-      <p style="margin-bottom:6px;"><strong>Quais são as metragens e tipologias do Sublime Pompéia?</strong></p>
-      <p style="margin-bottom:16px;">O Sublime Pompéia da Tibério oferece studios (24 a 31 m²), apartamentos de 2 dormitórios com suíte (47 m²) e apartamentos de 3 dormitórios com suítes (75 a 77 m²), com opções de varanda gourmet e até 2 vagas determinadas.</p>
+    <div class="tech-card">
+      <h3>Perguntas frequentes sobre o Sublime Pompéia</h3>
 
-      <p style="margin-bottom:6px;"><strong>Onde fica localizado o Sublime Pompéia?</strong></p>
-      <p style="margin-bottom:16px;">O empreendimento fica no bairro da Pompéia, Zona Oeste de São Paulo, a cerca de 5 minutos da Estação Vila Madalena do Metrô e próximo à futura estação Sesc Pompéia, Shopping Bourbon e Allianz Parque.</p>
+      <p><strong>Quais são as metragens e tipologias do Sublime Pompéia?</strong></p>
+      <p>O Sublime Pompéia da Tibério oferece studios (24 a 31 m²), apartamentos de 2 dormitórios com suíte (47 m²) e apartamentos de 3 dormitórios com suítes (75 a 77 m²), com opções de varanda gourmet e até 2 vagas determinadas.</p>
 
-      <p style="margin-bottom:6px;"><strong>Quais são as áreas de lazer do Sublime Pompéia?</strong></p>
-      <p style="margin-bottom:0;">O condomínio conta com piscina, academia (fitness), churrasqueira na cobertura, coworking, pet spa, quadra esportiva (play sports) e playground.</p>
+      <p><strong>Onde fica localizado o Sublime Pompéia?</strong></p>
+      <p>O empreendimento fica no bairro da Pompéia, Zona Oeste de São Paulo, a cerca de 5 minutos da Estação Vila Madalena do Metrô e próximo à futura estação Sesc Pompéia, Shopping Bourbon e Allianz Parque.</p>
+
+      <p><strong>Quais são as áreas de lazer do Sublime Pompéia?</strong></p>
+      <p>O condomínio conta com piscina, academia (fitness), churrasqueira na cobertura, coworking, pet spa, quadra esportiva (play sports) e playground.</p>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contato">
+  <div class="contact-box">
+    <h2>Quer conhecer o Sublime Pompéia?</h2>
+    <p>Preencha seus dados e fale diretamente comigo pelo WhatsApp.</p>
 
-<div class="contact-box">
-
-<h2>
-Quer conhecer o Sublime Pompéia?
-</h2>
-
-<p>
-Preencha seus dados e fale diretamente comigo pelo WhatsApp.
-</p>
-
-<form
-class="form"
-onsubmit="enviarWhatsApp(event)"
->
-
-<input
-type="text"
-id="nome"
-placeholder="Seu nome"
-required
->
-
-<input
-type="tel"
-id="telefone"
-placeholder="Seu WhatsApp"
-required
->
-
-<button type="submit">
-Quero informações
-</button>
-
-</form>
-
-</div>
-
+    <form class="form" onsubmit="enviarWhatsApp(event)">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="tel" id="telefone" placeholder="Seu WhatsApp" required>
+      <button type="submit">Quero informações</button>
+    </form>
+  </div>
 </section>
 
-
 <footer>
-
-<p>
-Sandro Imóveis Inteligentes
-</p>
-
-<p>
-CRECI: 86489
-</p>
-
+  <p>Sandro Imóveis Inteligentes</p>
+  <p>CRECI: 86489</p>
 </footer>
 
-
 <a
-href="https://wa.me/5511947842342"
-class="whatsapp"
-target="_blank"
-aria-label="Falar pelo WhatsApp"
+  href="https://wa.me/5511947842342"
+  class="whatsapp"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Falar pelo WhatsApp"
 >
-☏
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+  </svg>
 </a>
 
-
 <script>
-
 function enviarWhatsApp(event){
-
-event.preventDefault();
-
-var nome =
-document.getElementById("nome").value;
-
-var telefone =
-document.getElementById("telefone").value;
-
-var mensagem =
-"Olá Sandro! Meu nome é " +
-nome +
-". Meu WhatsApp é " +
-telefone +
-". Tenho interesse no Sublime Pompéia. Gostaria de conhecer as opções de apartamentos, plantas, studios e condições comerciais.";
-
-var url =
-"https://wa.me/5511947842342?text=" +
-encodeURIComponent(mensagem);
-
-window.open(url,"_blank");
-
+  event.preventDefault();
+  var nome = document.getElementById("nome").value;
+  var telefone = document.getElementById("telefone").value;
+  var mensagem =
+    "Olá Sandro! Meu nome é " + nome +
+    ". Meu WhatsApp é " + telefone +
+    ". Tenho interesse no Sublime Pompéia. Gostaria de conhecer as opções de apartamentos, plantas, studios e condições comerciais.";
+  var url = "https://wa.me/5511947842342?text=" + encodeURIComponent(mensagem);
+  window.open(url, "_blank");
 }
-
 </script>
-
 
 </body>
 </html>
